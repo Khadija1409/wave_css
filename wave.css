@@ -1,0 +1,156 @@
+body {
+
+
+
+    .trace {
+        background-color: rgb(41, 41, 222);
+        border-radius: 5px;
+
+    }
+
+    .blanc {
+        background-color: white;
+        border-radius: 5px;
+    }
+
+
+
+    .paras {
+        color: white;
+    }
+
+    .points {
+        display: flex;
+        justify-content: center;
+        color: white;
+
+    }
+
+    .eye {
+        padding: 1%;
+    }
+
+    .divbtnn button {
+        margin-top: px;
+        margin-left: 45%;
+        background-color: rgb(179, 179, 210);
+        border-radius: 30px;
+        color: rgb(101, 101, 241);
+        border-color: rgb(162, 162, 234);
+
+    }
+
+    .Image {
+        margin-left: 30%;
+
+    }
+
+    .k1 {
+        display: flex;
+        gap: 25%;
+        padding: 20px;
+
+    }
+
+    .k2 {
+        display: flex;
+        gap: 27%;
+        padding: 20px;
+    }
+
+    .re {
+        display: flex;
+        gap: 87%;
+        color: blue;
+    }
+
+    .mois {
+        color: gray;
+    }
+
+    .cof {
+        display: flex;
+        gap: 77%;
+        margin-top: 1%;
+        color: blue;
+    }
+
+    .pi {
+        color: gray;
+    }
+
+    .khady {
+        display: flex;
+        gap: 77%;
+        margin-top: 1%;
+        color: blue;
+    }
+
+    .date {
+        color: gray;
+    }
+
+    .maman {
+        display: flex;
+        gap: 78%;
+        margin-top: 1%;
+        color: blue;
+    }
+
+    .mm {
+        color: gray;
+    }
+
+    .user i {
+        color: blue;
+        background-color: lightsteelblue;
+        border-radius: 400px;
+        padding: 10px;
+    }
+
+    .basket i {
+        color: orangered;
+        background-color: rgb(236, 236, 138);
+        border-radius: 100px;
+        padding: 10px;
+    }
+    .phone i {
+        color: rgb(83, 180, 240);
+        background-color: rgb(195, 227, 248);
+        border-radius: 100px;
+        padding: 10px;
+    }
+     .bank i {
+        color: red;
+        background-color: rgb(244, 223, 226);
+        border-radius: 100px;
+        padding: 10px;
+     }
+    .card i {
+        color: rgb(165, 9, 165);
+        background-color: rgb(248, 191, 248);
+        border-radius: 100px;
+        padding: 10px;
+    }
+    .gift i {
+        color: rgb(53, 139, 53);
+        background-color: rgb(217, 236, 198);
+        border-radius: 100px;
+        padding: 10px;
+    }
+    .vault i {
+        color: rgb(214, 29, 60);
+        background-color: pink;
+        border-radius: 100px;
+        padding: 10px;
+    }
+    .tata i {
+    color:rgb(207, 117, 85);
+    background-color: blanchedalmond;
+    border-radius: 100px;
+    padding: 10px;
+    }
+
+
+
+}
